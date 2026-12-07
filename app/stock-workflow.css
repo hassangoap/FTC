@@ -1,0 +1,64 @@
+@media screen {
+  .stock-workflow-hub { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:12px; margin:18px 0; }
+  .stock-workflow-hub > button { display:flex; align-items:center; gap:12px; min-width:0; padding:17px; border:1px solid #dbe8e1; border-radius:12px; background:#fff; color:#315e4e; text-align:start; }
+  .stock-workflow-hub > button:hover { background:#f0f8f3; border-color:#a9cdbc; }
+  .stock-workflow-hub b,.stock-workflow-hub small { display:block; }
+  .stock-workflow-hub b { font-size:14px; }
+  .stock-workflow-hub small { font-size:11px; color:#718a7f; margin-top:5px; line-height:1.7; }
+  .stock-workflow-hub button > span:last-child { margin-inline-start:auto; color:#86ab99; }
+  .stock-hub-icon { display:grid; place-items:center; width:38px; height:38px; flex-shrink:0; border-radius:10px; background:#eaf5ed; font-size:23px; }
+  .stock-scope-control { display:flex; align-items:center; gap:8px; font-size:12px; color:#4d7063; }
+  .stock-scope-control select { min-width:150px; }
+  .stock-entry-layout { display:grid; grid-template-columns:minmax(245px,.85fr) minmax(0,1.55fr); align-items:start; gap:18px; margin-bottom:23px; }
+  .stock-picker { background:#f3f8f5; border:1px solid #dce9e1; border-radius:12px; padding:15px; min-width:0; }
+  .stock-section-heading { display:flex; align-items:center; justify-content:space-between; gap:8px; margin-bottom:14px; }
+  .stock-section-heading h3 { font-size:15px; margin:0; }
+  .stock-picker .batch-search { margin-bottom:10px; }
+  .stock-picker .batch-search input { width:100%; min-height:42px; }
+  .stock-picker-status { color:#708d80; font-size:11px; margin-bottom:10px; }
+  .stock-picker-results { display:grid; gap:7px; max-height:345px; overflow:auto; scrollbar-width:thin; }
+  .stock-picker-results > button { display:flex; align-items:center; justify-content:space-between; gap:9px; padding:11px; border:1px solid #dce8e2; border-radius:9px; background:#fff; text-align:start; min-width:0; color:#355b4b; }
+  .stock-picker-results > button:hover { border-color:#8cbaa4; }
+  .stock-picker-results b { display:block; font-size:12px; overflow-wrap:anywhere; }
+  .stock-picker-results small { display:block; color:#789083; font-size:10px; margin-top:4px; }
+  .stock-picker-results button > span:last-child { color:#4d9974; font-size:23px; }
+  .stock-entry-cart { min-width:0; background:#fff; border:1px solid #dfe9ec; border-radius:12px; padding:15px; }
+  .stock-entry-cart > h3 { font-size:15px; margin:0 0 15px; }
+  .stock-lines-wrap { max-height:420px; overflow:auto; }
+  .stock-lines-wrap table { min-width:460px; }
+  .stock-lines-wrap td,.stock-lines-wrap th { padding:11px; }
+  .stock-entry-row > td:first-child { min-width:140px; overflow-wrap:anywhere; }
+  .stock-entry-row input { width:85px; min-height:39px; border:1px solid #d9e6e1; border-radius:7px; padding:8px; }
+  .stock-entry-row input[name="stock-cost"] { width:100px; }
+  .stock-entry-row b { font-size:12px; }
+  .stock-supplier-picker { min-width:0; margin-bottom:16px; }
+  .stock-supplier-choice { display:flex; gap:10px; align-items:center; flex-wrap:wrap; }
+  .stock-supplier-choice > select { flex:1; min-width:180px; min-height:42px; border:1px solid #d7e6df; border-radius:9px; padding:9px 12px; background:#fff; color:#315648; }
+  .stock-live-total { position:sticky; top:-24px; z-index:3; display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:8px; background:#edf7f1; border:1px solid #d8e9df; border-radius:9px; padding:12px 15px; margin:0 0 20px; color:#2c624a; font-size:13px; box-shadow:0 3px 9px #1b49300a; }
+  .stock-live-total > span { color:#587d68; font-size:12px; }
+  .stock-summary { display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:12px; padding:17px; background:#edf7f0; border:1px solid #d6e9dd; border-radius:11px; margin-block:15px; }
+  .stock-summary small { color:#658475; font-size:11px; display:block; }
+  .stock-summary b { font-size:17px; display:block; margin-top:7px; }
+  .stock-summary .money small { display:inline; }
+  .stock-feedback { padding:12px 14px; border-radius:8px; background:#f1f8f4; color:#3e7259; font-size:12px; margin-top:14px; line-height:1.8; }
+  .stock-feedback.error { background:#fff6e9; color:#8f6a36; }
+  .stock-empty { padding:22px 13px; color:#7c9386; text-align:center; font-size:12px; }
+  .stock-empty .button { display:block; margin:12px auto 0; }
+  .stock-review-scope { display:flex; flex-wrap:wrap; gap:13px 24px; padding:16px; background:#eef8f1; border:1px solid #d7e8dd; border-radius:11px; margin-bottom:18px; color:#36664e; }
+  .stock-count-toolbar { display:flex; align-items:center; justify-content:space-between; gap:18px; margin-block:18px; }
+  .stock-count-toolbar > .field { width:min(380px,100%); margin:0; }
+  .stock-count-wrap { max-height:465px; }
+  .stock-count-wrap table { min-width:620px; }
+  .stock-count-row input { width:100px; min-height:38px; border:1px solid #d6e3de; border-radius:8px; padding:8px; }
+  .stock-count-row > td:last-child { min-width:165px; }
+  .stock-count-row .button { margin:2px; }
+  .stock-row-error { background:#fff0ed!important; }
+  .stock-row-error input { border-color:#cd9b8f; }
+  .stock-row-stale { box-shadow:inset -3px 0 #d3a656; background:#fff8e8!important; }
+  #stock-payment-controls[hidden] { display:none!important; }
+  #stock-editor .form-section-description { margin-top:0; }
+  #stock-editor .field input[readonly] { background:#f2f6f4; }
+  @media (max-width:1000px) { .stock-workflow-hub { grid-template-columns:1fr; }.stock-workflow-hub > button { padding:13px; }.stock-entry-layout { grid-template-columns:1fr; }.stock-picker-results { max-height:200px; } }
+  @container (max-width:850px) { .stock-entry-layout { grid-template-columns:1fr; }.stock-picker-results { max-height:180px; }.stock-summary { grid-template-columns:repeat(2,minmax(0,1fr)); } }
+  @media (max-width:760px) { .stock-summary { grid-template-columns:repeat(2,minmax(0,1fr)); }.stock-count-toolbar { align-items:flex-start; flex-direction:column; gap:12px; }.stock-picker,.stock-entry-cart { padding:12px; }.stock-supplier-choice > select { min-width:150px; }.stock-summary b { font-size:15px; } }
+}

@@ -1,0 +1,16 @@
+{
+  "model.js": "4a7e7aa09908e984541312254f00c44cf11b6a9553b27b36295237351695639f",
+  "accounting.js": "8914f0c7e8730ac3f69283f631991f9b8325835afc6e3bcf86df1c80ca2523ca",
+  "enterprise.js": "6861a00d31d74b2d3e6d5cd9dc4522a931c0511ca694670ea3164db2b08db1ed",
+  "shipping.js": "618e1e7b08bd55ff0fa1710d18b57418280c59fa566bbbef5b43a4e2e6d278cc",
+  "crm.js": "7da1dbfffb70104ab9e7c71999ad646b3be130a5dd9bad0aec3de57f5f7c8e2a",
+  "access.js": "31b2a873b01c7569f7f7e4584f722504c8aee664d145392cd119fb6d03f214c6",
+  "erp-core.js": "f669bd7c799267faba38c40c5ef27c6db1e0d05581468e66e8bc91841216ec9e",
+  "customer-orders.js": "f26edbe421654f5464fcc933c56e3fc81815169c655b15c00c069b79e6614da4",
+  "invoice-amendments.js": "200a1885a48affb1dc9e354a40130c70db45d5fbc6d122dacda9d0f8f2fbef4d",
+  "account-administration.js": "c002435235cc9aafbde5a679be5aee3cf54b41f4e7664aa1e2dc73550c9b3b2a",
+  "accounting-review.js": "747cd6ffb943d5f8352ae168cec69ef18aa673e61e05dbd5261773f2bbec9a9a",
+  "finance-summary.js": "961b3d49f44f89fef2c62af4961e1de124409933a58654d98aca687af2b328aa",
+  "communications.js": "c754d8f5f8bfc97d89074296650629a3b2219f9cb278ee032db5654a8a0b1808",
+  "invoice-output.js": "a6ffe994db00464a43b97c71be3d681f42bf16054305bcde68f4d1d85f39df2c"
+}

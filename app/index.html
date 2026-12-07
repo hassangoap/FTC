@@ -1,0 +1,156 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="techdesk-token" content="__APP_TOKEN__">
+  <meta name="color-scheme" content="light">
+  <meta name="theme-color" content="#155e50">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-title" content="FTC">
+  <link rel="manifest" href="/manifest.webmanifest">
+  <link rel="apple-touch-icon" href="/icon-192.png">
+  <script src="/online.js" defer></script>
+  <title>FTC Online | إدارة أعمالك</title>
+  <link rel="icon" type="image/svg+xml" href="/icon.svg">
+  <link rel="stylesheet" href="/styles.css">
+  <link rel="stylesheet" href="/workspace.css">
+  <link rel="stylesheet" href="/layout.css">
+  <link rel="stylesheet" href="/customer-orders.css">
+  <link rel="stylesheet" href="/stock-workflow.css">
+  <link rel="stylesheet" href="/finance-workspace.css">
+  <link rel="stylesheet" href="/clarity.css">
+  <link rel="stylesheet" href="/large-windows.css">
+  <link rel="stylesheet" href="/work-access.css">
+  <link rel="stylesheet" href="/overview.css">
+  <link rel="stylesheet" href="/erp-workspace.css">
+  <link rel="stylesheet" href="/report-export.css">
+  <link rel="stylesheet" href="/workspace-care.css">
+  <link rel="stylesheet" href="/stock-invoice-print.css">
+  <link rel="stylesheet" href="/forms-layout.css">
+  <link rel="stylesheet" href="/invoice-output.css">
+  <link rel="stylesheet" href="/care.css">
+  <link rel="stylesheet" href="/erp-hub.css">
+  <link rel="stylesheet" href="/form-assist.css">
+  <script src="/enterprise.js" defer></script>
+  <script src="/shipping.js" defer></script>
+  <script src="/account-administration.js" defer></script>
+  <script src="/invoice-amendments.js" defer></script>
+  <script src="/accounting.js" defer></script>
+  <script src="/customer-orders.js" defer></script>
+  <script src="/erp-core.js" defer></script>
+  <script src="/access.js" defer></script>
+  <script src="/crm.js" defer></script>
+  <script src="/model.js" defer></script>
+  <script src="/form-assist.js" defer></script>
+  <script src="/movement-chart.js" defer></script>
+  <script src="/accounting-review.js" defer></script>
+  <script src="/erp-hub.js" defer></script>
+  <script src="/report-format.js" defer></script>
+  <script src="/jszip.min.js" defer></script>
+  <script src="/spreadsheet.js" defer></script>
+  <script src="/windows.js" defer></script>
+  <script src="/quick-entry.js" defer></script>
+  <script src="/layout.js" defer></script>
+  <script src="/work-access.js" defer></script>
+  <script src="/invoice-output.js" defer></script>
+  <script src="/communications.js" defer></script>
+  <script src="/care-ui.js" defer></script>
+  <script src="/erp-hub-ui.js" defer></script>
+  <script src="/app.js" defer></script>
+  <script src="/accounting-ui.js" defer></script>
+  <script src="/accounting-links-ui.js" defer></script>
+  <script src="/movement-chart-ui.js" defer></script>
+  <script src="/enterprise-ui.js" defer></script>
+  <script src="/erp-workspace.js" defer></script>
+  <script src="/shipping-ui.js" defer></script>
+  <script src="/customer-orders-ui.js" defer></script>
+  <script src="/stock-workflow.js" defer></script>
+  <script src="/vendor-jsbarcode-code128.min.js" defer></script>
+  <script src="/stock-labels.js" defer></script>
+  <script src="/finance-summary.js" defer></script>
+  <script src="/finance-workspace.js" defer></script>
+  <script src="/clarity.js" defer></script>
+  <script src="/report-export.js" defer></script>
+  <script src="/workspace-care.js" defer></script>
+  <link rel="stylesheet" href="/online.css">
+</head>
+<body class="auth-mode">
+  <section id="auth-screen" class="auth-screen" aria-label="تسجيل الدخول"><div class="loading"><span class="spinner"></span><p>جاري تجهيز مساحة العمل…</p></div></section>
+  <aside class="sidebar" id="app-sidebar" aria-label="أقسام البرنامج">
+    <a class="brand" href="#dashboard" aria-label="FTC: نظرة عامة" title="نظرة عامة"><span class="brand-icon ftc-mark">FTC</span><span><b dir="ltr">FTC</b><small>كل أعمالك. في مكان واحد.</small></span></a>
+    <div class="sidebar-controls">
+      <button type="button" id="sidebar-toggle" class="sidebar-control" data-action="sidebar-toggle" aria-controls="navigation" aria-expanded="false" aria-label="توسيع القائمة الجانبية" title="توسيع القائمة الجانبية"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M14 5v14m3-10h1m-1 3h1m-1 3h1"/></svg><span id="sidebar-toggle-label">توسيع القائمة</span></button>
+      <button type="button" id="sidebar-search-button" class="sidebar-control" data-action="sidebar-search" aria-label="ابحث عن قسم" title="ابحث عن قسم" aria-controls="nav-search"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 5 5"/></svg></button>
+    </div>
+    <div class="company-chip"><span class="avatar">PC</span><span><strong id="company-label">شركة الكمبيوتر</strong><small>المبيعات والحسابات والمخزون</small></span></div>
+    <p class="nav-caption">مساحة العمل</p>
+    <label class="nav-search"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 5 5"/></svg><input id="nav-search" type="search" placeholder="ابحث عن قسم…" aria-label="بحث في أقسام البرنامج" autocomplete="off"></label>
+    <nav id="navigation" aria-label="القائمة الرئيسية"></nav>
+    <div class="sidebar-bottom">
+      <div class="offline"><i></i><span>يعمل على جهازك<small>بدون اتصال بالإنترنت</small></span></div>
+      <button class="exit" data-action="exit" aria-label="إغلاق البرنامج" title="إغلاق البرنامج"><span class="sidebar-exit-label">إغلاق البرنامج</span><span class="sidebar-exit-icon" aria-hidden="true">↪</span></button>
+      <button class="exit" data-action="logout" aria-label="تسجيل الخروج" title="تسجيل الخروج"><span class="sidebar-exit-label">تسجيل الخروج</span><span class="sidebar-exit-icon" aria-hidden="true">⇠</span></button>
+      <small class="version">FTC · الإصدار ٥.١٧.٠</small>
+    </div>
+  </aside>
+  <button class="menu-backdrop" data-action="toggle-menu" aria-label="إغلاق القائمة" tabindex="-1"></button>
+  <div class="workspace">
+    <header class="topbar">
+      <button class="icon-button mobile-toggle" data-action="toggle-menu" aria-label="فتح القائمة" aria-expanded="false" aria-controls="app-sidebar">☰</button>
+      <div class="breadcrumb">مساحة العمل <span>/</span> <b id="breadcrumb">نظرة عامة</b></div>
+      <label class="search" id="search-area"><span aria-hidden="true">⌕</span><input id="page-search" placeholder="ابحث في الصفحة الحالية…" aria-label="بحث في الصفحة الحالية" autocomplete="off"><kbd>بحث</kbd></label>
+      <button type="button" class="work-access-button" id="work-button" data-work-action="open" aria-label="وصول سريع: ابحث عن مهمة أو قسم" aria-haspopup="dialog" aria-controls="work-dialog" aria-expanded="false" aria-keyshortcuts="Control+K" title="وصول سريع · Ctrl + K"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 5 5"/></svg><span>وصول سريع</span></button>
+      <div class="save-indicator" id="save-indicator"><i></i><span>محفوظ على الخادم</span></div>
+      <button type="button" class="clarity-open" id="clarity-button" data-clarity-action="open" aria-haspopup="dialog" aria-controls="clarity-dialog" aria-expanded="false" title="وضوح العرض وحجم النص"><b aria-hidden="true">أأ</b><span>وضوح العرض</span></button>
+      <button class="density-button" id="layout-density-button" data-action="layout-density" aria-pressed="false" aria-label="طريقة العرض: مريح. اضغط للعرض المكثف."><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M5 5h14M5 12h14M5 19h14M2 5h.01M2 12h.01M2 19h.01"/></svg><span id="layout-density-label">عرض مريح</span></button>
+      <button class="icon-button window-button" id="window-button" data-action="window-manager" aria-label="النوافذ" title="الأقسام والنوافذ · Ctrl + Alt + W"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><rect x="3" y="8" width="13" height="13" rx="2"/><path d="M8 8V5a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2h-3"/></svg><span class="window-button-label">الأقسام</span><b id="window-count">١</b></button>
+      <button class="icon-button ext-notification-button" data-action="ext-navigate" data-id="notifications" aria-label="التنبيهات" title="التنبيهات"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 8a6 6 0 0 0-12 0c0 7-3 7-3 9h18c0-2-3-2-3-9M10 21h4"/></svg><b id="ext-notification-count" hidden></b></button>
+      <button class="icon-button" data-action="shortcuts" aria-label="المساعدة والاختصارات" title="المساعدة والاختصارات">?</button>
+      <button class="icon-button admin-only" data-action="backup" aria-label="تنزيل نسخة احتياطية" title="تنزيل نسخة احتياطية">↓</button>
+      <button class="account-button" data-action="account" aria-label="إعدادات حسابي"><span class="user-avatar" id="user-avatar">T</span><span><b id="user-label"></b><small id="user-role"></small></span><span class="account-chevron">⌄</span></button>
+    </header>
+    <div id="connection-warning" role="alert" hidden></div>
+    <main id="main" tabindex="-1" aria-live="polite"><div class="loading"><span class="spinner"></span><p>جاري فتح بيانات الشركة…</p></div></main>
+    <footer class="page-footer"><span>FTC لإدارة المبيعات والعملاء</span><span>تنظيم أوضح. متابعة أسهل.</span></footer>
+  </div>
+  <div id="window-sync-warning" class="window-update-notice" role="status" hidden></div>
+  <dialog id="work-dialog" aria-labelledby="work-title" aria-describedby="work-description">
+    <header class="work-dialog-head">
+      <div><p class="work-dialog-eyebrow">مساحة العمل</p><h2 id="work-title">وصول سريع</h2><p id="work-description">ابحث عن مهمة تبدأها أو قسم تفتحه.</p></div>
+      <button type="button" class="work-close" data-work-action="close" aria-label="إغلاق الوصول السريع">×</button>
+    </header>
+    <div class="work-search-panel">
+      <label class="work-search-label" for="work-search">ابحث في المهام والأقسام</label>
+      <input type="search" id="work-search" placeholder="مثل: فاتورة بيع، جرد، متابعة طلب…" autocomplete="off">
+      <div class="work-filters" role="group" aria-label="تصفية نتائج الوصول السريع">
+        <button type="button" data-work-action="filter" data-work-id="all" aria-pressed="true">الكل</button>
+        <button type="button" data-work-action="filter" data-work-id="task" aria-pressed="false">المهام</button>
+        <button type="button" data-work-action="filter" data-work-id="section" aria-pressed="false">الأقسام</button>
+        <button type="button" data-work-action="filter" data-work-id="favorites" aria-pressed="false">المفضلة</button>
+      </div>
+      <p id="work-count" role="status"></p>
+    </div>
+    <ul id="work-results" aria-label="نتائج الوصول السريع"></ul>
+    <p id="work-empty" hidden></p>
+    <footer class="work-dialog-footer"><p id="work-message" role="status"></p><span>استخدم الأسهم للتنقل، و<kbd>Enter</kbd> للفتح، و<kbd>Esc</kbd> للرجوع.</span></footer>
+  </dialog>
+  <dialog id="window-manager" class="windows-dialog" aria-labelledby="window-manager-title">
+    <div class="modal-header"><div><h2 id="window-manager-title">الأقسام والنوافذ</h2><p>اختر قسمًا لفتحه داخل نفس الصفحة، أو انتقل إلى نافذة مفتوحة. بيانات النماذج المكتوبة تبقى في مكانها.</p></div><button type="button" class="close" data-action="window-manager-close" aria-label="إغلاق قائمة النوافذ">×</button></div>
+    <div class="modal-content"><div class="window-manager-layout"><section class="window-directory-panel" aria-label="دليل الأقسام"><div class="directory-heading"><h3>دليل الأقسام</h3><span id="window-directory-count" role="status"></span></div><label class="field directory-search"><span>الوصول السريع للقسم</span><input type="search" id="window-directory-search" placeholder="المبيعات، العملاء، الصيانة، الحسابات…" aria-label="البحث في دليل الأقسام" autocomplete="off"></label><div id="window-directory"></div></section><aside class="window-opened-panel"><section class="window-open-section"><label class="field"><span>فتح نافذة للقسم</span><select id="window-section" aria-label="القسم المطلوب"></select></label><div class="action-grid"><button type="button" class="button primary" data-action="window-open">فتح نافذة داخلية للقسم</button><button type="button" class="button secondary" data-action="window-copy">نسخة أخرى من القسم داخل مساحة العمل</button></div></section><h3>النوافذ المفتوحة</h3><ul id="window-list" class="window-list"></ul><p class="inline-hint">اسحب عنوان النافذة لتحريكها، واستخدم «جنب بعض» أو «متراكبة» لترتيب النوافذ. إغلاق نافذة يترك الباقي يعمل.</p></aside></div></div>
+    <div class="modal-footer"><button type="button" class="button secondary" data-action="window-close">إغلاق النافذة الداخلية الحالية</button><button type="button" class="button secondary" data-action="window-manager-close">رجوع للعمل</button></div>
+  </dialog>
+  <dialog id="modal" aria-labelledby="modal-title">
+    <form id="modal-form" novalidate>
+      <div class="modal-header"><div><h2 id="modal-title"></h2><p id="modal-description"></p></div><div class="modal-window-actions"><button type="button" class="icon-button" data-action="window-manager" aria-label="النوافذ" title="فتح نافذة أخرى مع الاحتفاظ بالنموذج">▣</button><button type="button" class="close" data-action="close-modal" aria-label="إغلاق النموذج">×</button></div></div>
+      <div id="window-draft-warning" class="window-update-notice" role="status" hidden></div>
+      <div class="modal-content" id="modal-content"></div>
+      <div class="form-error" id="form-error" role="alert" hidden></div>
+      <div class="modal-footer"><span>تُحفظ التغييرات على الخادم المشترك</span><button class="button secondary" type="button" data-action="close-modal">إلغاء</button><button class="button primary" type="submit" id="submit-modal">حفظ</button></div>
+    </form>
+  </dialog>
+  <div id="toast" role="status" hidden></div>
+  <section id="print-area" aria-label="معاينة الطباعة" hidden></section>
+  <input id="restore-file" type="file" accept=".json,application/json" hidden>
+</body>
+</html>

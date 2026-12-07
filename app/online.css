@@ -1,0 +1,14 @@
+/* Keep the original full-size workspace and compact navigation on every device. */
+html { -webkit-text-size-adjust: 100%; }
+body { min-height: 100dvh; }
+#online-status.offline { color: #a33a27; }
+.page-footer #install-ftc { padding: 0 4px; font-size: 11px; }
+@media (max-width: 640px) {
+  input, select, textarea { font-size: max(16px, 1em); }
+  .auth-form-side { padding-bottom: max(24px, env(safe-area-inset-bottom)); }
+  .auth-mode { overflow-y: auto; }
+  .page-footer { gap: 6px; flex-wrap: wrap; }
+  #online-status { font-size: 10px; }
+  .modal-footer { padding-bottom: max(12px, env(safe-area-inset-bottom)); }
+}
+@media print { #online-status, #install-ftc { display: none !important; } }

@@ -1,0 +1,81 @@
+/* Stock search, private sale costing, invoice branding, and label print layouts. */
+@media screen {
+  .stock-catalog-search {
+    display:flex; align-items:center; flex-wrap:wrap; gap:8px 11px;
+    padding:12px 15px; border-bottom:1px solid #dbe8e2; background:#f3f9f6;
+  }
+  .stock-catalog-search label { font-weight:750; color:#254e3d; }
+  .stock-catalog-search input { flex:1 1 235px; min-width:0; min-height:36px; padding:6px 9px; border:1px solid #a9c6b8; border-radius:8px; background:#fff; }
+  .stock-catalog-search [role="status"] { color:#436455; }
+  .stock-scan-repeat { margin:6px 0 0; color:#405e55; }
+  .picker-cost,.line-cost-preview { display:block; margin-top:3px; font-weight:650; color:#365b70; }
+  .invoice-cost-summary { min-width:0; margin:9px 0; padding:10px 12px; border:1px solid #c9dde9; border-radius:10px; background:#f0f7fb; color:#244e62; }
+  .invoice-cost-summary h4 { display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:3px 9px; margin:0 0 3px; }
+  .invoice-cost-summary h4 small { font-weight:650; font-size:.8em; color:#3f6679; }
+  .invoice-cost-summary > div { display:flex; align-items:baseline; justify-content:space-between; flex-wrap:wrap; gap:2px 8px; }
+  .invoice-cost-summary p { margin:5px 0 0; font-size:var(--ui-small,13px); }
+  .invoice-cost-summary.below-cost { background:#fff4ec; border-color:#d7a788; color:#803b2f; }
+  .invoice-cost-summary.below-cost #invoice-cost-hint { font-weight:750; }
+  .invoice-logo-settings { display:grid; grid-template-columns:auto minmax(0,1fr); align-items:start; gap:11px; padding:12px; border:1px solid #d4e4de; border-radius:10px; background:#f7faf8; }
+  .invoice-logo-settings h3 { margin:0; color:#244f3b; }
+  .invoice-logo-settings p { margin:4px 0 8px; color:#425e51; }
+  .invoice-logo-preview { display:grid; place-items:center; width:115px; min-height:78px; padding:8px; border:1px dashed #a8c0b3; border-radius:8px; background:#fff; color:#436453; }
+  .invoice-logo-preview img { max-width:100%; max-height:70px; object-fit:contain; }
+  .invoice-logo-settings input[type="file"] { max-width:100%; padding:6px; }
+  .invoice-logo-actions { display:flex; flex-wrap:wrap; align-items:center; gap:5px 8px; margin-top:6px; }
+  .invoice-logo-actions [role="status"] { color:#3e5b4f; font-size:var(--ui-small,13px); }
+  .stock-label-config { display:flex; flex-wrap:wrap; align-items:end; gap:8px 14px; margin-bottom:11px; }
+  .stock-label-config p { flex:1 1 230px; margin:0; color:#496459; }
+  .stock-label-layout { display:grid; grid-template-columns:minmax(0,1fr) minmax(0,1fr); gap:12px; }
+  .stock-label-layout > section { min-width:0; padding:10px; border:1px solid #d7e6df; border-radius:10px; background:#f8fbfa; }
+  .stock-label-layout h3 { margin:0 0 6px; color:#254d3b; }
+  .stock-label-layout h3 small { font-weight:550; }
+  .stock-label-results,#stock-label-selected { max-height:320px; overflow:auto; padding:2px; }
+  .stock-label-match,.stock-label-row { width:100%; display:flex; align-items:center; gap:7px; min-width:0; padding:5px 8px; border:1px solid #dce8e3; border-radius:7px; background:#fff; color:#2c4a3e; margin:4px 0; text-align:start; }
+  .stock-label-match { justify-content:space-between; }
+  .stock-label-match:not(:disabled):hover { background:#e8f4ed; border-color:#9bbfaf; }
+  .stock-label-match:disabled { opacity:.65; cursor:default; }
+  .stock-label-match span:first-child,.stock-label-row > div { min-width:0; overflow-wrap:anywhere; }
+  .stock-label-match small,.stock-label-row small { display:block; color:#4c665a; }
+  .stock-label-row > div { flex:1; }
+  .stock-label-row > label { display:grid; gap:2px; flex:0 0 52px; color:#3d5a4d; }
+  .stock-label-row input:not([type="hidden"]) { width:100%; text-align:center; padding:4px; }
+  .stock-label-row .button { flex-shrink:0; }
+  .stock-label-sheet { padding:12px; margin:0 auto; width:max-content; max-width:100%; overflow-x:auto; }
+  .stock-label-page { margin:0 0 9px; background:#fff; padding:3px; width:max-content; border:1px solid #d5e2dd; border-radius:6px; }
+  .stock-label { outline:1px dashed #c8d6cf; }
+  .stock-label-instructions { text-align:center; color:#425e53; padding:10px; margin:0; }
+  .sale-document { border-top:4px solid #287354; }
+  @media(max-width:800px) { .stock-label-layout { grid-template-columns:minmax(0,1fr); }.stock-label-results { max-height:185px; } }
+  @media(max-width:560px) { .invoice-logo-settings { grid-template-columns:minmax(0,1fr); }.invoice-logo-preview { width:100%; } }
+}
+
+.sale-document .document-brand { align-items:center; gap:12px; }
+.sale-document .document-company { display:flex; align-items:center; flex-wrap:wrap; gap:10px 16px; min-width:0; }
+.sale-document .document-title { display:flex; flex-direction:column; align-items:flex-end; gap:3px; flex-shrink:0; text-align:end; }
+.sale-document .document-title > b { line-height:1.35; }
+.sale-document .document-title > p { display:block; margin:0; direction:ltr; unicode-bidi:isolate; white-space:nowrap; }
+.sale-company-logo { display:block; width:auto; height:auto; max-width:42mm; max-height:20mm; object-fit:contain; }
+.stock-label { box-sizing:border-box; display:flex; flex-direction:column; align-items:center; justify-content:center; gap:.9mm; padding:1.5mm 2mm; width:50mm; height:30mm; background:#fff; color:#000; break-inside:avoid; overflow:hidden; }
+.stock-label-thermal70 .stock-label { width:70mm; height:40mm; }
+.stock-label-a4 .stock-label { width:60mm; height:30mm; }
+.stock-label-a4 .stock-label-page { display:grid; grid-template-columns:repeat(3,60mm); gap:2mm; }
+.stock-label svg { display:block; flex-shrink:0; }
+.stock-label-name { font:700 9pt/1.22 'Segoe UI',Tahoma,Arial,sans-serif; text-align:center; overflow-wrap:anywhere; display:-webkit-box; -webkit-box-orient:vertical; -webkit-line-clamp:2; overflow:hidden; }
+.stock-label-value { max-width:100%; font:8pt/1.12 ui-monospace,Consolas,monospace; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
+
+@page ftc-label-thermal50 { size:50mm 30mm; margin:0; }
+@page ftc-label-thermal70 { size:70mm 40mm; margin:0; }
+@page ftc-label-a4 { size:A4; margin:10mm; }
+@media print {
+  .sale-document .document-brand { break-inside:avoid; padding-bottom:12px; margin-bottom:15px; }
+  .sale-document .document-title { text-align:end; }
+  #print-area:has(.stock-label-sheet) { min-height:0; margin:0; padding:0; }
+  .stock-label-instructions { display:none!important; }
+  .stock-label-sheet,.stock-label-page { margin:0; padding:0; border:0; box-shadow:none; overflow:visible; }
+  .stock-label-thermal50 { page:ftc-label-thermal50; }
+  .stock-label-thermal70 { page:ftc-label-thermal70; }
+  .stock-label-a4 { page:ftc-label-a4; }
+  .stock-label-page:not(:last-child) { break-after:page; }
+  .stock-label-page { break-inside:avoid; }
+}

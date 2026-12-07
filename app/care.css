@@ -1,0 +1,63 @@
+@media screen{
+ :is(#invoice-message-dialog,#care-message-dialog) .message-writing-options,
+ :is(#invoice-message-dialog,#care-message-dialog) .message-writing-previous{border:1px solid var(--line,#d7e4df);border-radius:10px;padding:10px 12px;margin:10px 0;min-width:0}
+ :is(#invoice-message-dialog,#care-message-dialog) :is(.message-writing-options,.message-writing-previous)>summary{cursor:pointer;color:#23654e;font-weight:600;line-height:1.9}
+ :is(#invoice-message-dialog,#care-message-dialog) .message-writing-options>.form-grid{margin-top:12px;min-width:0}
+ :is(#invoice-message-dialog,#care-message-dialog) .message-writing-options :is(select,textarea),
+ :is(#invoice-message-dialog,#care-message-dialog) .message-writing-previous textarea{width:100%;min-width:0;max-width:100%;resize:vertical;box-sizing:border-box}
+ :is(#invoice-message-dialog,#care-message-dialog) .message-writing-previous textarea{background:#f4f7f5;color:#536a60}
+ :is(#invoice-message-dialog,#care-message-dialog) .message-writing-meta{color:#466759;font-size:var(--ui-small,12px);overflow-wrap:anywhere;margin:8px 0}
+ #care-message-direct{display:block;overflow-wrap:anywhere;margin:8px 0;color:#176f5b}
+ .care-tabs{display:flex;flex-wrap:wrap;gap:7px;margin:0 0 15px}
+ .care-tabs button{border:1px solid #cfdfd6;border-radius:8px;background:#fff;color:#39634e;padding:8px 13px;font-size:var(--ui-small,13px);min-height:39px}
+ .care-tabs button.selected{background:#e3f2e8;border-color:#88b69b;color:#1e6541;font-weight:700}
+ .care-metrics{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin-bottom:16px}
+ .care-metrics>div,.care-profile-balances>div{border:1px solid #d5e3da;border-radius:10px;background:#f4f9f6;padding:13px 16px;min-width:0}
+ .care-metrics small,.care-profile-balances small{display:block;font-size:var(--ui-small,13px);color:#5b7867}
+ .care-metrics b{display:block;font-size:25px;color:#245e3e;margin-top:4px}
+ .care-filter-row{display:flex;align-items:end;gap:12px;flex-wrap:wrap;padding:14px}
+ .care-filter-row label{font-size:var(--ui-small,13px);min-width:180px;color:#3e6450}
+ .care-filter-row select{margin-top:5px;min-height:40px}
+ .care-board td{vertical-align:top}
+ .care-note-cell{min-width:230px;white-space:normal!important;overflow-wrap:anywhere;max-width:430px}
+ .care-profile-head{display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap;margin-bottom:15px}
+ .care-profile-head h3{font-size:20px;color:#28573e}
+ .care-profile-head .action-grid{margin:0}
+ .care-profile-balances{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-bottom:16px}
+ .care-profile-balances b{display:block;font-size:20px;margin-top:5px}
+ .care-section-title{font-size:var(--ui-text,15px);margin:22px 0 10px;color:#315d44}
+ .care-detail-title{display:flex;justify-content:space-between;gap:12px;margin-bottom:15px}
+ .care-detail-title h3{font-size:20px;overflow-wrap:anywhere}
+ .care-timeline{list-style:none;padding:0;margin:0}
+ .care-timeline li{padding:12px 15px;border-inline-start:3px solid #96bfa5;background:#f6faf7;border-bottom:1px solid #e0eae3;margin:0 0 8px;border-radius:6px}
+ .care-timeline b,.care-timeline p{font-size:var(--ui-small,13px);line-height:1.9}
+ .care-timeline small{font-size:11px;color:#67816f}
+ .care-alerts{margin-top:18px}
+ .care-alert-row{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:13px 17px;border-bottom:1px solid #dfebe3}
+ .care-alert-row span{min-width:0;overflow-wrap:anywhere}
+ .care-alert-row small{display:block;margin-top:5px;color:#688371}
+ .care-supply-results{display:grid;grid-template-columns:1fr 1fr;gap:7px;max-height:160px;overflow:auto;margin:10px 0 15px}
+ .care-supply-results button{display:grid;grid-template-columns:1fr auto;text-align:start;gap:3px 8px;padding:9px 12px;border:1px solid #d6e4da;border-radius:8px;background:#f4faf6;color:#345e44;min-width:0}
+ .care-supply-results b{font-size:var(--ui-small,13px);grid-column:1}
+ .care-supply-results small{font-size:11px;grid-column:1;overflow-wrap:anywhere}
+ .care-supply-results button>span{grid-column:2;grid-row:1/3;font-size:22px;align-self:center}
+ #care-supply-lines input{width:90px;min-height:40px}
+ #care-message-dialog{padding:0;width:min(880px,calc(100vw - 24px));max-width:calc(100vw - 24px);max-height:calc(100dvh - 24px);border:1px solid #c9ddcf;border-radius:12px;background:#fff;color:#234332;box-shadow:0 18px 70px #173c3540;z-index:105}
+ #care-message-dialog::backdrop{background:#17372d66}
+ #care-message-form{display:flex;flex-direction:column;max-height:calc(100dvh - 26px);min-height:0}
+ #care-message-dialog .modal-header{padding:15px 20px;gap:12px;flex-shrink:0}
+ #care-message-dialog h2{font-size:calc(var(--ui-title,27px) - 5px)}
+ #care-message-dialog .modal-header p{font-size:var(--ui-small,13px);margin-top:4px}
+ .care-message-body{padding:15px 20px;min-height:0;overflow:auto}
+ .care-message-body .form-grid{gap:10px 15px}
+ .care-message-body .field{margin-bottom:12px}
+ .care-message-body .field>span{font-size:var(--ui-small,13px);color:#3a6049;font-weight:650}
+ .care-message-body :is(input,select,textarea){font-size:var(--ui-text,15px);min-height:40px}
+ #care-message-text{font:var(--ui-text,15px)/1.85 Tahoma,'Segoe UI',Arial,sans-serif;min-height:220px;resize:vertical;direction:rtl}
+ #care-message-status{font-size:var(--ui-small,13px);color:#4d7059;line-height:1.9;margin:9px 0}
+ #care-message-error{background:#fff0eb;color:#943c2b;padding:10px;border-radius:7px;font-size:var(--ui-small,13px)}
+ #care-message-dialog .modal-footer{padding:11px 20px;gap:8px;flex-wrap:wrap;flex-shrink:0}
+ #care-message-dialog :is(button,input,select,textarea):focus-visible,.care-tabs button:focus-visible{outline:2px solid #258560;outline-offset:2px}
+ @media(max-width:760px){.care-metrics{grid-template-columns:1fr 1fr}.care-profile-balances{grid-template-columns:1fr}.care-filter-row label{min-width:0;flex:1 1 150px}.care-message-body{padding:12px}.care-message-body .form-grid{grid-template-columns:1fr}.care-supply-results{grid-template-columns:1fr}#care-message-dialog .modal-footer{padding:10px 12px}#care-message-dialog .button{font-size:12px;min-height:40px}}
+}
+@media print{#care-message-dialog{display:none!important}}

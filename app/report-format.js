@@ -1,0 +1,26 @@
+(function(root,factory){if(typeof module==='object'&&module.exports)module.exports=factory(require('./model.js'));else root.TechDeskReportFormat=factory(root.TechDeskModel);})(typeof globalThis!=='undefined'?globalThis:this,function(M){
+  'use strict';
+  const need=(ok,message)=>{if(!ok)throw Error(message);},escape=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+  const inline=v=>escape(v).replace(/\b\d{4}-\d{2}-\d{2}\b/g,x=>'<bdi dir="ltr">'+x+'</bdi>'),cellHtml=v=>typeof v==='number'||/^[+\-\dA-Za-z][\dA-Za-z+_.:/\s-]*$/.test(String(v))?'<bdi dir="ltr">'+escape(v)+'</bdi>':inline(v);
+  const text=(v,max=32767)=>{need(typeof v==='string'&&v.length<=max,'بيانات نصية غير صالحة للتقرير');return v;};
+  const cell=v=>{need(typeof v==='string'||typeof v==='number'&&Number.isFinite(v),'قيمة غير صالحة في التقرير');return typeof v==='string'?text(v):v;};
+  function fromCents(spec,raw,moneyColumns=[]){const cols=new Set(moneyColumns);return {...spec,rows:raw.map((r,i)=>r.map((v,j)=>i&&cols.has(j)?(need(Number.isSafeInteger(v),'مبلغ يتجاوز دقة التقرير'),v/100):v)),displayRows:raw.map((r,i)=>r.map((v,j)=>i&&cols.has(j)?(v/100).toFixed(2):v))};}
+  function normalize(packet,meta){
+    need(packet&&/^[a-z0-9_-]{1,90}$/.test(packet.key),'نوع تقرير غير مدعوم');text(packet.title,200);text(packet.scope||'',3000);
+    need(Array.isArray(packet.rows)&&packet.rows.length>0&&packet.rows.length<=100001,'لا توجد بنية تقرير صالحة أو أن عدد الصفوف يتجاوز ١٠٠ ألف');
+    const width=packet.rows[0].length;need(width>0&&width<=100,'أعمدة التقرير غير صالحة');
+    const rows=packet.rows.map(r=>{need(Array.isArray(r)&&r.length===width,'عدد أعمدة التقرير غير متطابق');return r.map(cell);});
+    const displayRows=(packet.displayRows||rows).map(r=>{need(Array.isArray(r)&&r.length===width,'أعمدة المعاينة غير متطابقة');return r.map(cell);});need(displayRows.length===rows.length,'عدد صفوف المعاينة لا يطابق التقرير');
+    need(M.validStamp(meta.generatedAt),'تاريخ استخراج التقرير غير صحيح');const date=M.accounting.day(meta.generatedAt);
+    const summary=(packet.summary||[]).map(x=>({label:text(x.label,250),text:text(String(x.text??''),1000)}));need(summary.length<=40,'ملخص التقرير كبير');
+    const notes=(packet.notes||[]).map(x=>text(x,4000));need(notes.length<=20,'ملاحظات كثيرة للتقرير');
+    return {key:packet.key,title:packet.title,scope:packet.scope||'',rows,displayRows,summary,notes,count:rows.length-1,columns:width,query:text(meta.query||'',3000),company:{name:text(meta.company?.companyName||'FTC',120),address:text(meta.company?.address||'',250),phone:text(meta.company?.phone||'',50)},logo:M.invoiceLogo(meta.logo||''),generatedAt:meta.generatedAt,generatedBy:text(meta.generatedBy||'',120),date,filename:'FTC-Report-'+packet.key+'-'+date};
+  }
+  function metadata(p){return [['التقرير',p.title],['الشركة',p.company.name],['نطاق التقرير',p.scope],['البحث',p.query||'كل النتائج المطابقة للفلاتر'],['عدد صفوف البيانات',p.count],['تاريخ الاستخراج',new Date(p.generatedAt).toLocaleString('ar-EG',{timeZone:'Africa/Cairo'})],['المستخدم',p.generatedBy],['عملة القيم المالية','الجنيه المصري'],...p.summary.map(x=>[x.label,x.text]),...p.notes.map(x=>['ملاحظة',x])];}
+  const sheets=p=>[{name:'بيانات التقرير',rows:p.rows},{name:'ملخص ونطاق التقرير',rows:[['البيان','القيمة'],...metadata(p)]}];
+  const csv=p=>M.csv([...metadata(p),[],...p.displayRows]);
+  function table(p,start=0,end=p.count){return '<table class="rpt-data-table"><thead><tr>'+p.displayRows[0].map(v=>'<th>'+escape(v)+'</th>').join('')+'</tr></thead><tbody>'+p.displayRows.slice(start+1,end+1).map(r=>'<tr>'+r.map(v=>'<td>'+cellHtml(v)+'</td>').join('')+'</tr>').join('')+(!p.count?'<tr><td colspan="'+p.columns+'">لا توجد بيانات مطابقة للفترة والفلاتر المختارة.</td></tr>':'')+'</tbody></table>';}
+  function summary(p){return '<div class="rpt-summary">'+p.summary.map(x=>'<div><small>'+escape(x.label)+'</small><b>'+escape(x.text)+'</b></div>').join('')+'</div>';}
+  function html(p,orientation='portrait'){need(['portrait','landscape'].includes(orientation),'اتجاه طباعة غير صالح');return '<article class="document ftc-extracted-report rpt-'+orientation+'" dir="rtl"><header class="rpt-document-head"><div class="rpt-company">'+(p.logo?'<img alt="شعار الشركة" src="'+escape(p.logo)+'">':'')+'<div><h2>'+escape(p.company.name)+'</h2><p>'+escape(p.company.address)+'</p><p dir="ltr">'+escape(p.company.phone)+'</p></div></div><div><h1>'+escape(p.title)+'</h1><p>'+inline(p.scope)+'</p></div></header><div class="rpt-document-meta"><span>استخراج: '+escape(new Date(p.generatedAt).toLocaleString('ar-EG',{timeZone:'Africa/Cairo'}))+'</span><span>المستخدم: '+escape(p.generatedBy)+'</span><span>عدد صفوف البيانات: '+escape(p.count)+'</span></div>'+(p.query?'<p class="rpt-scope">البحث: '+escape(p.query)+'</p>':'')+summary(p)+'<p class="rpt-scope">القيم المالية بالجنيه المصري. يشمل التقرير كل النتائج المطابقة، عبر جميع صفحات العرض.</p>'+p.notes.map(x=>'<p class="rpt-scope">'+escape(x)+'</p>').join('')+table(p)+'<footer class="rpt-document-footer">FTC · '+escape(p.title)+' · '+inline(p.scope)+'</footer></article>';}
+  return {fromCents,normalize,metadata,sheets,csv,table,summary,html,inline};
+});

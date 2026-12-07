@@ -1,0 +1,22 @@
+@media screen {
+  .customer-order-metrics { grid-template-columns:repeat(4,minmax(0,1fr)); }
+  .customer-order-filter { display:flex; align-items:center; gap:9px; font-size:12px; color:#5d7988; }
+  .customer-order-filter select { min-width:140px; }
+  .customer-order-summary { display:flex; align-items:center; justify-content:space-between; gap:14px; border:1px solid #dce9e3; background:#f3faf6; padding:15px 20px; margin-bottom:20px; border-radius:11px; }
+  .customer-order-summary b { color:#2c6552; font-size:14px; }
+  .customer-order-summary span { display:block; color:#708b7e; font-size:12px; margin-top:3px; }
+  .customer-order-detail-head { display:flex; align-items:center; justify-content:space-between; gap:12px; margin-bottom:22px; }
+  .customer-order-detail-head > span:last-child { color:#78919f; font-size:11px; }
+  .customer-order-history-title { margin:24px 0 14px; }
+  .customer-order-history { list-style:none; padding:0; margin:16px 0; }
+  .customer-order-history > li { position:relative; border-inline-start:2px solid #d3e7dc; padding:0 18px 23px 0; margin-inline-start:7px; }
+  .customer-order-history > li::before { content:''; position:absolute; right:-6px; top:5px; width:10px; height:10px; background:#5caa8a; border:2px solid #fff; border-radius:50%; }
+  .customer-order-history > li > div { display:flex; align-items:center; gap:10px; margin-bottom:7px; }
+  .customer-order-history p { white-space:pre-wrap; overflow-wrap:anywhere; color:#4f6d7a; font-size:13px; }
+  .customer-order-history small { display:block; color:#7c929f; margin-top:8px; font-size:11px; }
+  .customer-order-history ul { color:#6a8390; font-size:11px; padding-inline-start:16px; overflow-wrap:anywhere; }
+  #customer-order-editor .form-section > .form-grid { padding-top:9px; }
+  .brand-icon.ftc-mark { font-size:16px; letter-spacing:-1px; font-family:'Segoe UI',Arial,sans-serif; font-weight:800; line-height:43px; }
+  .brand-icon.ftc-mark > span { display:none; }
+  @media (max-width:760px) { .customer-order-metrics { grid-template-columns:repeat(2,minmax(0,1fr)); }.customer-order-summary { padding:13px; }.customer-order-filter { flex-wrap:wrap; } }
+}
