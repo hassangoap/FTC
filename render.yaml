@@ -1,0 +1,26 @@
+# A paid persistent-disk service is required. Review the provider's price before creating it.
+services:
+  - type: web
+    name: ftc-online
+    runtime: node
+    buildCommand: npm run check && npm test
+    startCommand: npm start
+    plan: starter
+    numInstances: 1
+    autoDeployTrigger: checksPass
+    healthCheckPath: /healthz
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: PUBLIC_ORIGIN
+        sync: false
+      - key: FTC_SETUP_KEY
+        generateValue: true
+      - key: TRUST_PROXY
+        value: "true"
+      - key: FTC_DATA_DIR
+        value: /data
+    disk:
+      name: ftc-data
+      mountPath: /data
+      sizeGB: 1

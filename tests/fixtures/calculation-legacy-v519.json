@@ -1,0 +1,1344 @@
+{
+  "format": "ftc-math-legacy-v519",
+  "ids": {
+    "customer": "legacy-math-1",
+    "supplier": "legacy-math-2",
+    "products": [
+      "legacy-math-3",
+      "legacy-math-5",
+      "legacy-math-7"
+    ],
+    "sale": "legacy-math-9",
+    "purchase": "legacy-math-19"
+  },
+  "data": {
+    "schema": 3,
+    "settings": {
+      "companyName": "شركة الكمبيوتر",
+      "phone": "",
+      "address": "",
+      "currency": "ج.م",
+      "invoiceNote": "شكرًا لتعاملكم معنا"
+    },
+    "counters": {
+      "invoice": 2,
+      "repair": 1,
+      "quote": 1
+    },
+    "products": [
+      {
+        "id": "legacy-math-3",
+        "sku": "LEGACY-0",
+        "name": "اختبار 0",
+        "category": "أجهزة",
+        "price": 1,
+        "low": 0,
+        "sourceCode": "",
+        "warranty": "",
+        "note": "",
+        "unit": "قطعة",
+        "department": "computer",
+        "priceSet": true,
+        "cost": 0,
+        "stock": 3,
+        "archived": false,
+        "createdAt": "2026-11-10T09:00:00Z",
+        "sourceBatch": ""
+      },
+      {
+        "id": "legacy-math-5",
+        "sku": "LEGACY-1",
+        "name": "اختبار 1",
+        "category": "أجهزة",
+        "price": 1,
+        "low": 0,
+        "sourceCode": "",
+        "warranty": "",
+        "note": "",
+        "unit": "قطعة",
+        "department": "computer",
+        "priceSet": true,
+        "cost": 0,
+        "stock": 3,
+        "archived": false,
+        "createdAt": "2026-11-10T09:00:00Z",
+        "sourceBatch": ""
+      },
+      {
+        "id": "legacy-math-7",
+        "sku": "LEGACY-2",
+        "name": "اختبار 2",
+        "category": "أجهزة",
+        "price": 0,
+        "low": 0,
+        "sourceCode": "",
+        "warranty": "",
+        "note": "",
+        "unit": "قطعة",
+        "department": "computer",
+        "priceSet": true,
+        "cost": 1,
+        "stock": 3,
+        "archived": false,
+        "createdAt": "2026-11-10T09:00:00Z",
+        "sourceBatch": ""
+      }
+    ],
+    "customers": [
+      {
+        "id": "legacy-math-1",
+        "name": "عميل اختبار قديم",
+        "phone": "01000000000",
+        "note": "",
+        "createdAt": "2026-11-10T09:00:00Z"
+      }
+    ],
+    "invoices": [
+      {
+        "id": "legacy-math-9",
+        "number": "INV-00001",
+        "customerId": "legacy-math-1",
+        "customerName": "عميل اختبار قديم",
+        "customerPhone": "01000000000",
+        "company": {
+          "companyName": "شركة الكمبيوتر",
+          "phone": "",
+          "address": "",
+          "currency": "ج.م",
+          "invoiceNote": "شكرًا لتعاملكم معنا"
+        },
+        "lines": [
+          {
+            "productId": "legacy-math-3",
+            "sku": "LEGACY-0",
+            "name": "اختبار 0",
+            "qty": 1,
+            "price": 1,
+            "cost": 0,
+            "total": 1
+          },
+          {
+            "productId": "legacy-math-5",
+            "sku": "LEGACY-1",
+            "name": "اختبار 1",
+            "qty": 1,
+            "price": 1,
+            "cost": 0,
+            "total": 1
+          },
+          {
+            "productId": "legacy-math-7",
+            "sku": "LEGACY-2",
+            "name": "اختبار 2",
+            "qty": 1,
+            "price": 0,
+            "cost": 0,
+            "total": 0
+          }
+        ],
+        "subtotal": 2,
+        "discount": 1,
+        "taxRateBp": 0,
+        "taxTotal": 0,
+        "total": 1,
+        "payments": [
+          {
+            "id": "legacy-math-10",
+            "amount": 1,
+            "method": "cash",
+            "at": "2026-11-10T09:00:00Z"
+          }
+        ],
+        "status": "active",
+        "note": "",
+        "createdAt": "2026-11-10T09:00:00Z",
+        "taxIssuer": {
+          "taxId": "",
+          "activityCode": "",
+          "branchCode": "",
+          "address": ""
+        },
+        "taxCustomer": {},
+        "costCenterId": "",
+        "creditTotal": 1,
+        "refundTotal": 1
+      }
+    ],
+    "repairs": [],
+    "movements": [
+      {
+        "id": "legacy-math-4",
+        "productId": "legacy-math-3",
+        "delta": 3,
+        "kind": "opening",
+        "unitCost": 0,
+        "refId": "legacy-math-3",
+        "supplier": "",
+        "note": "رصيد افتتاحي",
+        "at": "2026-11-10T09:00:00Z"
+      },
+      {
+        "id": "legacy-math-6",
+        "productId": "legacy-math-5",
+        "delta": 3,
+        "kind": "opening",
+        "unitCost": 0,
+        "refId": "legacy-math-5",
+        "supplier": "",
+        "note": "رصيد افتتاحي",
+        "at": "2026-11-10T09:00:00Z"
+      },
+      {
+        "id": "legacy-math-8",
+        "productId": "legacy-math-7",
+        "delta": 3,
+        "kind": "opening",
+        "unitCost": 0,
+        "refId": "legacy-math-7",
+        "supplier": "",
+        "note": "رصيد افتتاحي",
+        "at": "2026-11-10T09:00:00Z"
+      },
+      {
+        "id": "legacy-math-11",
+        "productId": "legacy-math-3",
+        "delta": -1,
+        "kind": "sale",
+        "unitCost": 0,
+        "refId": "legacy-math-9",
+        "supplier": "",
+        "note": "",
+        "at": "2026-11-10T09:00:00Z"
+      },
+      {
+        "id": "legacy-math-12",
+        "productId": "legacy-math-5",
+        "delta": -1,
+        "kind": "sale",
+        "unitCost": 0,
+        "refId": "legacy-math-9",
+        "supplier": "",
+        "note": "",
+        "at": "2026-11-10T09:00:00Z"
+      },
+      {
+        "id": "legacy-math-13",
+        "productId": "legacy-math-7",
+        "delta": -1,
+        "kind": "sale",
+        "unitCost": 0,
+        "refId": "legacy-math-9",
+        "supplier": "",
+        "note": "",
+        "at": "2026-11-10T09:00:00Z"
+      },
+      {
+        "id": "legacy-math-17",
+        "productId": "legacy-math-7",
+        "delta": 1,
+        "kind": "salesReturn",
+        "unitCost": 0,
+        "refId": "legacy-math-16",
+        "supplier": "",
+        "note": "مرتجع مسجل سابقًا",
+        "at": "2026-11-10T09:00:00Z"
+      },
+      {
+        "id": "legacy-math-20",
+        "productId": "legacy-math-3",
+        "delta": 1,
+        "kind": "purchase",
+        "unitCost": 0,
+        "refId": "legacy-math-19",
+        "supplier": "مورد اختبار قديم",
+        "note": "فاتورة شراء PUR-000001",
+        "at": "2026-11-10T09:00:00Z"
+      },
+      {
+        "id": "legacy-math-21",
+        "productId": "legacy-math-5",
+        "delta": 1,
+        "kind": "purchase",
+        "unitCost": 0,
+        "refId": "legacy-math-19",
+        "supplier": "مورد اختبار قديم",
+        "note": "فاتورة شراء PUR-000001",
+        "at": "2026-11-10T09:00:00Z"
+      },
+      {
+        "id": "legacy-math-22",
+        "productId": "legacy-math-7",
+        "delta": 1,
+        "kind": "purchase",
+        "unitCost": 2,
+        "refId": "legacy-math-19",
+        "supplier": "مورد اختبار قديم",
+        "note": "فاتورة شراء PUR-000001",
+        "at": "2026-11-10T09:00:00Z"
+      },
+      {
+        "id": "legacy-math-30",
+        "productId": "legacy-math-7",
+        "delta": -1,
+        "kind": "purchaseReturn",
+        "unitCost": 1,
+        "refId": "legacy-math-29",
+        "supplier": "",
+        "note": "مرتجع شراء مسجل سابقًا",
+        "at": "2026-11-10T09:00:00Z"
+      }
+    ],
+    "expenses": [],
+    "quotes": [],
+    "audit": [],
+    "catalogBatches": [],
+    "accountingVersion": 1,
+    "ledger": {
+      "version": 1,
+      "nextJournal": 8,
+      "nextPurchase": 2,
+      "nextOrder": 1,
+      "nextReturn": 3,
+      "accounts": [
+        {
+          "id": "assets",
+          "code": "1",
+          "name": "الأصول",
+          "parent": "",
+          "type": "asset",
+          "group": true,
+          "active": true,
+          "system": true,
+          "cashKind": ""
+        },
+        {
+          "id": "liabilities",
+          "code": "2",
+          "name": "الالتزامات",
+          "parent": "",
+          "type": "liability",
+          "group": true,
+          "active": true,
+          "system": true,
+          "cashKind": ""
+        },
+        {
+          "id": "equity",
+          "code": "3",
+          "name": "حقوق الملكية",
+          "parent": "",
+          "type": "equity",
+          "group": true,
+          "active": true,
+          "system": true,
+          "cashKind": ""
+        },
+        {
+          "id": "income",
+          "code": "4",
+          "name": "الإيرادات",
+          "parent": "",
+          "type": "income",
+          "group": true,
+          "active": true,
+          "system": true,
+          "cashKind": ""
+        },
+        {
+          "id": "expenses",
+          "code": "5",
+          "name": "المصروفات",
+          "parent": "",
+          "type": "expense",
+          "group": true,
+          "active": true,
+          "system": true,
+          "cashKind": ""
+        },
+        {
+          "id": "cash",
+          "code": "1101",
+          "name": "الخزينة",
+          "parent": "assets",
+          "type": "asset",
+          "group": false,
+          "active": true,
+          "system": true,
+          "cashKind": "cash"
+        },
+        {
+          "id": "bank",
+          "code": "1102",
+          "name": "البنك الرئيسي",
+          "parent": "assets",
+          "type": "asset",
+          "group": false,
+          "active": true,
+          "system": true,
+          "cashKind": "bank"
+        },
+        {
+          "id": "card",
+          "code": "1103",
+          "name": "تحصيلات البطاقات قيد التسوية",
+          "parent": "assets",
+          "type": "asset",
+          "group": false,
+          "active": true,
+          "system": true,
+          "cashKind": "clearing"
+        },
+        {
+          "id": "ar",
+          "code": "1201",
+          "name": "العملاء",
+          "parent": "assets",
+          "type": "asset",
+          "group": false,
+          "active": true,
+          "system": true,
+          "cashKind": ""
+        },
+        {
+          "id": "inventory",
+          "code": "1301",
+          "name": "المخزون",
+          "parent": "assets",
+          "type": "asset",
+          "group": false,
+          "active": true,
+          "system": true,
+          "cashKind": ""
+        },
+        {
+          "id": "vatIn",
+          "code": "1401",
+          "name": "ضريبة مدخلات قابلة للخصم",
+          "parent": "assets",
+          "type": "asset",
+          "group": false,
+          "active": true,
+          "system": true,
+          "cashKind": ""
+        },
+        {
+          "id": "ap",
+          "code": "2101",
+          "name": "الموردون",
+          "parent": "liabilities",
+          "type": "liability",
+          "group": false,
+          "active": true,
+          "system": true,
+          "cashKind": ""
+        },
+        {
+          "id": "vatOut",
+          "code": "2201",
+          "name": "ضريبة مخرجات",
+          "parent": "liabilities",
+          "type": "liability",
+          "group": false,
+          "active": true,
+          "system": true,
+          "cashKind": ""
+        },
+        {
+          "id": "advances",
+          "code": "2301",
+          "name": "دفعات صيانة قبل التسليم",
+          "parent": "liabilities",
+          "type": "liability",
+          "group": false,
+          "active": true,
+          "system": true,
+          "cashKind": ""
+        },
+        {
+          "id": "capital",
+          "code": "3101",
+          "name": "رأس المال والأرصدة الافتتاحية",
+          "parent": "equity",
+          "type": "equity",
+          "group": false,
+          "active": true,
+          "system": true,
+          "cashKind": ""
+        },
+        {
+          "id": "migration",
+          "code": "3102",
+          "name": "فروق ترحيل تحتاج مراجعة",
+          "parent": "equity",
+          "type": "equity",
+          "group": false,
+          "active": true,
+          "system": true,
+          "cashKind": ""
+        },
+        {
+          "id": "sales",
+          "code": "4101",
+          "name": "مبيعات البضاعة",
+          "parent": "income",
+          "type": "income",
+          "group": false,
+          "active": true,
+          "system": true,
+          "cashKind": ""
+        },
+        {
+          "id": "salesReturns",
+          "code": "4102",
+          "name": "مردودات المبيعات",
+          "parent": "income",
+          "type": "income",
+          "group": false,
+          "active": true,
+          "system": true,
+          "cashKind": ""
+        },
+        {
+          "id": "service",
+          "code": "4201",
+          "name": "إيرادات الصيانة المسلّمة",
+          "parent": "income",
+          "type": "income",
+          "group": false,
+          "active": true,
+          "system": true,
+          "cashKind": ""
+        },
+        {
+          "id": "cogs",
+          "code": "5101",
+          "name": "تكلفة البضاعة المباعة",
+          "parent": "expenses",
+          "type": "expense",
+          "group": false,
+          "active": true,
+          "system": true,
+          "cashKind": ""
+        },
+        {
+          "id": "operating",
+          "code": "5201",
+          "name": "مصروفات التشغيل",
+          "parent": "expenses",
+          "type": "expense",
+          "group": false,
+          "active": true,
+          "system": true,
+          "cashKind": ""
+        },
+        {
+          "id": "variance",
+          "code": "5301",
+          "name": "فروق الجرد والتقييم",
+          "parent": "expenses",
+          "type": "expense",
+          "group": false,
+          "active": true,
+          "system": true,
+          "cashKind": ""
+        },
+        {
+          "id": "rounding",
+          "code": "5401",
+          "name": "فروق تقريب تكلفة المخزون",
+          "parent": "expenses",
+          "type": "expense",
+          "group": false,
+          "active": true,
+          "system": true,
+          "cashKind": ""
+        },
+        {
+          "id": "vodafoneCash",
+          "code": "1104",
+          "name": "محفظة فودافون كاش",
+          "parent": "assets",
+          "type": "asset",
+          "group": false,
+          "active": true,
+          "system": true,
+          "cashKind": "cash",
+          "paymentChannel": "vodafone"
+        },
+        {
+          "id": "shippingReceivable",
+          "code": "1202",
+          "name": "تحصيلات لدى شركات الشحن",
+          "parent": "assets",
+          "type": "asset",
+          "group": false,
+          "active": true,
+          "system": true,
+          "cashKind": "",
+          "paymentChannel": ""
+        },
+        {
+          "id": "shippingPayable",
+          "code": "2102",
+          "name": "مستحقات شركات الشحن",
+          "parent": "liabilities",
+          "type": "liability",
+          "group": false,
+          "active": true,
+          "system": true,
+          "cashKind": "",
+          "paymentChannel": ""
+        },
+        {
+          "id": "shippingExpense",
+          "code": "5202",
+          "name": "مصاريف الشحن والتوصيل",
+          "parent": "expenses",
+          "type": "expense",
+          "group": false,
+          "active": true,
+          "system": true,
+          "cashKind": "",
+          "paymentChannel": ""
+        },
+        {
+          "id": "paymentFees",
+          "code": "5203",
+          "name": "رسوم التحويل والمحافظ",
+          "parent": "expenses",
+          "type": "expense",
+          "group": false,
+          "active": true,
+          "system": true,
+          "cashKind": "",
+          "paymentChannel": ""
+        },
+        {
+          "id": "fixedAssets",
+          "code": "1500",
+          "name": "الأصول الثابتة",
+          "parent": "assets",
+          "type": "asset",
+          "group": true,
+          "active": true,
+          "system": true,
+          "cashKind": ""
+        },
+        {
+          "id": "assetEquipment",
+          "code": "1501",
+          "name": "الأجهزة والمعدات",
+          "parent": "fixedAssets",
+          "type": "asset",
+          "group": false,
+          "active": true,
+          "system": true,
+          "cashKind": ""
+        },
+        {
+          "id": "assetVehicles",
+          "code": "1502",
+          "name": "السيارات",
+          "parent": "fixedAssets",
+          "type": "asset",
+          "group": false,
+          "active": true,
+          "system": true,
+          "cashKind": ""
+        },
+        {
+          "id": "assetBuildings",
+          "code": "1503",
+          "name": "المباني",
+          "parent": "fixedAssets",
+          "type": "asset",
+          "group": false,
+          "active": true,
+          "system": true,
+          "cashKind": ""
+        },
+        {
+          "id": "assetOther",
+          "code": "1504",
+          "name": "أصول ثابتة أخرى",
+          "parent": "fixedAssets",
+          "type": "asset",
+          "group": false,
+          "active": true,
+          "system": true,
+          "cashKind": ""
+        },
+        {
+          "id": "accumDep",
+          "code": "1590",
+          "name": "مجمع إهلاك الأصول الثابتة",
+          "parent": "assets",
+          "type": "asset",
+          "group": false,
+          "active": true,
+          "system": true,
+          "cashKind": ""
+        },
+        {
+          "id": "staffLoans",
+          "code": "1601",
+          "name": "سلف وقروض الموظفين",
+          "parent": "assets",
+          "type": "asset",
+          "group": false,
+          "active": true,
+          "system": true,
+          "cashKind": ""
+        },
+        {
+          "id": "deliveredGoods",
+          "code": "1602",
+          "name": "بضاعة مسلّمة تنتظر الفوترة",
+          "parent": "assets",
+          "type": "asset",
+          "group": false,
+          "active": true,
+          "system": true,
+          "cashKind": ""
+        },
+        {
+          "id": "withholdingReceivable",
+          "code": "1603",
+          "name": "ضرائب مخصومة لدى الغير",
+          "parent": "assets",
+          "type": "asset",
+          "group": false,
+          "active": true,
+          "system": true,
+          "cashKind": ""
+        },
+        {
+          "id": "assetPayable",
+          "code": "2401",
+          "name": "دائنو شراء الأصول",
+          "parent": "liabilities",
+          "type": "liability",
+          "group": false,
+          "active": true,
+          "system": true,
+          "cashKind": ""
+        },
+        {
+          "id": "payrollPayable",
+          "code": "2402",
+          "name": "مرتبات مستحقة",
+          "parent": "liabilities",
+          "type": "liability",
+          "group": false,
+          "active": true,
+          "system": true,
+          "cashKind": ""
+        },
+        {
+          "id": "payrollTax",
+          "code": "2403",
+          "name": "ضرائب أجور مستحقة",
+          "parent": "liabilities",
+          "type": "liability",
+          "group": false,
+          "active": true,
+          "system": true,
+          "cashKind": ""
+        },
+        {
+          "id": "payrollInsurance",
+          "code": "2404",
+          "name": "تأمينات أجور مستحقة",
+          "parent": "liabilities",
+          "type": "liability",
+          "group": false,
+          "active": true,
+          "system": true,
+          "cashKind": ""
+        },
+        {
+          "id": "withholdingPayable",
+          "code": "2405",
+          "name": "ضرائب خصم مستحقة",
+          "parent": "liabilities",
+          "type": "liability",
+          "group": false,
+          "active": true,
+          "system": true,
+          "cashKind": ""
+        },
+        {
+          "id": "disposalGain",
+          "code": "4301",
+          "name": "أرباح استبعاد الأصول",
+          "parent": "income",
+          "type": "income",
+          "group": false,
+          "active": true,
+          "system": true,
+          "cashKind": ""
+        },
+        {
+          "id": "depreciation",
+          "code": "5501",
+          "name": "إهلاك الأصول الثابتة",
+          "parent": "expenses",
+          "type": "expense",
+          "group": false,
+          "active": true,
+          "system": true,
+          "cashKind": ""
+        },
+        {
+          "id": "disposalLoss",
+          "code": "5502",
+          "name": "خسائر استبعاد الأصول",
+          "parent": "expenses",
+          "type": "expense",
+          "group": false,
+          "active": true,
+          "system": true,
+          "cashKind": ""
+        },
+        {
+          "id": "salaryExpense",
+          "code": "5601",
+          "name": "الأجور والمرتبات",
+          "parent": "expenses",
+          "type": "expense",
+          "group": false,
+          "active": true,
+          "system": true,
+          "cashKind": ""
+        },
+        {
+          "id": "employerInsurance",
+          "code": "5602",
+          "name": "حصة المنشأة في التأمينات",
+          "parent": "expenses",
+          "type": "expense",
+          "group": false,
+          "active": true,
+          "system": true,
+          "cashKind": ""
+        }
+      ],
+      "journals": [
+        {
+          "id": "legacy-math-14",
+          "number": "JE-000001",
+          "date": "2026-11-10",
+          "memo": "بيع INV-00001",
+          "sourceType": "invoice",
+          "sourceId": "legacy-math-9",
+          "sourceKey": "invoice:legacy-math-9",
+          "reversalOf": "",
+          "flow": "operating",
+          "actorId": "fixture",
+          "actorName": "اختبار محفوظ",
+          "createdAt": "2026-11-10T09:00:00Z",
+          "costCenterId": "",
+          "lines": [
+            {
+              "accountId": "ar",
+              "debit": "1",
+              "credit": "0",
+              "partyType": "customer",
+              "partyId": "legacy-math-1",
+              "costCenterId": ""
+            },
+            {
+              "accountId": "sales",
+              "debit": "0",
+              "credit": "1",
+              "partyType": "",
+              "partyId": "",
+              "costCenterId": ""
+            }
+          ]
+        },
+        {
+          "id": "legacy-math-15",
+          "number": "JE-000002",
+          "date": "2026-11-10",
+          "memo": "تحصيل INV-00001",
+          "sourceType": "invoicePayment",
+          "sourceId": "legacy-math-10",
+          "sourceKey": "payment:legacy-math-10",
+          "reversalOf": "",
+          "flow": "operating",
+          "actorId": "fixture",
+          "actorName": "اختبار محفوظ",
+          "createdAt": "2026-11-10T09:00:00Z",
+          "costCenterId": "",
+          "lines": [
+            {
+              "accountId": "cash",
+              "debit": "1",
+              "credit": "0",
+              "partyType": "",
+              "partyId": "",
+              "costCenterId": ""
+            },
+            {
+              "accountId": "ar",
+              "debit": "0",
+              "credit": "1",
+              "partyType": "customer",
+              "partyId": "legacy-math-1",
+              "costCenterId": ""
+            }
+          ]
+        },
+        {
+          "id": "legacy-math-18",
+          "number": "JE-000003",
+          "date": "2026-11-10",
+          "memo": "مرتجع INV-00001",
+          "sourceType": "salesReturn",
+          "sourceId": "legacy-math-16",
+          "sourceKey": "return:legacy-math-16",
+          "reversalOf": "",
+          "flow": "operating",
+          "actorId": "fixture",
+          "actorName": "اختبار محفوظ",
+          "createdAt": "2026-11-10T09:00:00Z",
+          "costCenterId": "",
+          "lines": [
+            {
+              "accountId": "salesReturns",
+              "debit": "1",
+              "credit": "0",
+              "partyType": "",
+              "partyId": "",
+              "costCenterId": ""
+            },
+            {
+              "accountId": "ar",
+              "debit": "0",
+              "credit": "1",
+              "partyType": "customer",
+              "partyId": "legacy-math-1",
+              "costCenterId": ""
+            },
+            {
+              "accountId": "ar",
+              "debit": "1",
+              "credit": "0",
+              "partyType": "customer",
+              "partyId": "legacy-math-1",
+              "costCenterId": ""
+            },
+            {
+              "accountId": "cash",
+              "debit": "0",
+              "credit": "1",
+              "partyType": "",
+              "partyId": "",
+              "costCenterId": ""
+            }
+          ]
+        },
+        {
+          "id": "legacy-math-23",
+          "number": "JE-000004",
+          "date": "2026-11-10",
+          "memo": "شراء PUR-000001",
+          "sourceType": "purchaseInvoice",
+          "sourceId": "legacy-math-19",
+          "sourceKey": "purchase:legacy-math-19",
+          "reversalOf": "",
+          "flow": "operating",
+          "actorId": "fixture",
+          "actorName": "اختبار محفوظ",
+          "createdAt": "2026-11-10T09:00:00Z",
+          "costCenterId": "",
+          "lines": [
+            {
+              "accountId": "inventory",
+              "debit": "2",
+              "credit": "0",
+              "partyType": "",
+              "partyId": "",
+              "costCenterId": ""
+            },
+            {
+              "accountId": "ap",
+              "debit": "0",
+              "credit": "2",
+              "partyType": "supplier",
+              "partyId": "legacy-math-2",
+              "costCenterId": ""
+            }
+          ]
+        },
+        {
+          "id": "legacy-math-25",
+          "number": "JE-000005",
+          "date": "2026-11-10",
+          "memo": "سداد PUR-000001",
+          "sourceType": "purchasePayment",
+          "sourceId": "legacy-math-19",
+          "sourceKey": "purchase-payment:legacy-math-19",
+          "reversalOf": "",
+          "flow": "operating",
+          "actorId": "fixture",
+          "actorName": "اختبار محفوظ",
+          "createdAt": "2026-11-10T09:00:00Z",
+          "costCenterId": "",
+          "lines": [
+            {
+              "accountId": "ap",
+              "debit": "2",
+              "credit": "0",
+              "partyType": "supplier",
+              "partyId": "legacy-math-2",
+              "costCenterId": ""
+            },
+            {
+              "accountId": "cash",
+              "debit": "0",
+              "credit": "2",
+              "partyType": "",
+              "partyId": "",
+              "costCenterId": ""
+            }
+          ]
+        },
+        {
+          "id": "legacy-math-28",
+          "number": "JE-000006",
+          "date": "2026-11-10",
+          "memo": "تسوية فرق تقييم المخزون",
+          "sourceType": "valuation",
+          "sourceId": "legacy-math-26",
+          "sourceKey": "valuation:legacy-math-27",
+          "reversalOf": "",
+          "flow": "operating",
+          "actorId": "fixture",
+          "actorName": "اختبار محفوظ",
+          "createdAt": "2026-11-10T09:00:00Z",
+          "costCenterId": "",
+          "lines": [
+            {
+              "accountId": "inventory",
+              "debit": "2",
+              "credit": "0",
+              "partyType": "",
+              "partyId": "",
+              "costCenterId": ""
+            },
+            {
+              "accountId": "rounding",
+              "debit": "0",
+              "credit": "2",
+              "partyType": "",
+              "partyId": "",
+              "costCenterId": ""
+            }
+          ]
+        },
+        {
+          "id": "legacy-math-31",
+          "number": "JE-000007",
+          "date": "2026-11-10",
+          "memo": "مرتجع PUR-000001",
+          "sourceType": "purchaseReturn",
+          "sourceId": "legacy-math-29",
+          "sourceKey": "return:legacy-math-29",
+          "reversalOf": "",
+          "flow": "operating",
+          "actorId": "fixture",
+          "actorName": "اختبار محفوظ",
+          "createdAt": "2026-11-10T09:00:00Z",
+          "costCenterId": "",
+          "lines": [
+            {
+              "accountId": "ap",
+              "debit": "2",
+              "credit": "0",
+              "partyType": "supplier",
+              "partyId": "legacy-math-2",
+              "costCenterId": ""
+            },
+            {
+              "accountId": "inventory",
+              "debit": "0",
+              "credit": "1",
+              "partyType": "",
+              "partyId": "",
+              "costCenterId": ""
+            },
+            {
+              "accountId": "variance",
+              "debit": "0",
+              "credit": "1",
+              "partyType": "",
+              "partyId": "",
+              "costCenterId": ""
+            },
+            {
+              "accountId": "ap",
+              "debit": "0",
+              "credit": "2",
+              "partyType": "supplier",
+              "partyId": "legacy-math-2",
+              "costCenterId": ""
+            },
+            {
+              "accountId": "cash",
+              "debit": "2",
+              "credit": "0",
+              "partyType": "",
+              "partyId": "",
+              "costCenterId": ""
+            }
+          ]
+        }
+      ],
+      "suppliers": [
+        {
+          "id": "legacy-math-2",
+          "name": "مورد اختبار قديم",
+          "phone": "",
+          "taxId": "",
+          "address": "",
+          "note": "",
+          "active": true
+        }
+      ],
+      "profiles": [],
+      "purchases": [
+        {
+          "taxRecoverable": false,
+          "id": "legacy-math-19",
+          "number": "PUR-000001",
+          "supplierId": "legacy-math-2",
+          "supplierName": "مورد اختبار قديم",
+          "supplierInvoice": "",
+          "date": "2026-11-10",
+          "dueDate": "2026-11-10",
+          "createdAt": "2026-11-10T09:00:00Z",
+          "lines": [
+            {
+              "productId": "legacy-math-3",
+              "name": "اختبار 0",
+              "sku": "LEGACY-0",
+              "qty": 1,
+              "cost": 1,
+              "total": 1
+            },
+            {
+              "productId": "legacy-math-5",
+              "name": "اختبار 1",
+              "sku": "LEGACY-1",
+              "qty": 1,
+              "cost": 1,
+              "total": 1
+            },
+            {
+              "productId": "legacy-math-7",
+              "name": "اختبار 2",
+              "sku": "LEGACY-2",
+              "qty": 1,
+              "cost": 0,
+              "total": 0
+            }
+          ],
+          "subtotal": 2,
+          "discount": 1,
+          "taxRateBp": 10000,
+          "taxTotal": 1,
+          "total": 2,
+          "payments": [
+            {
+              "id": "legacy-math-24",
+              "amount": 2,
+              "method": "cash",
+              "at": "2026-11-10T09:00:00Z"
+            }
+          ],
+          "creditTotal": 2,
+          "refundTotal": 2,
+          "status": "active",
+          "warehouseId": "main",
+          "note": "",
+          "costCenterId": ""
+        }
+      ],
+      "returns": [
+        {
+          "id": "legacy-math-16",
+          "number": "RET-000001",
+          "type": "sale",
+          "documentId": "legacy-math-9",
+          "documentNumber": "INV-00001",
+          "partyType": "customer",
+          "partyId": "legacy-math-1",
+          "date": "2026-11-10",
+          "at": "2026-11-10T09:00:00Z",
+          "items": [
+            {
+              "productId": "legacy-math-7",
+              "qty": 1,
+              "net": 1,
+              "tax": 0,
+              "cost": 0,
+              "stockCost": 0
+            }
+          ],
+          "net": 1,
+          "tax": 0,
+          "total": 1,
+          "refund": 1,
+          "accountId": "cash",
+          "warehouseId": "main",
+          "note": "مرتجع مسجل سابقًا"
+        },
+        {
+          "id": "legacy-math-29",
+          "number": "RET-000002",
+          "type": "purchase",
+          "documentId": "legacy-math-19",
+          "documentNumber": "PUR-000001",
+          "partyType": "supplier",
+          "partyId": "legacy-math-2",
+          "date": "2026-11-10",
+          "at": "2026-11-10T09:00:00Z",
+          "items": [
+            {
+              "productId": "legacy-math-7",
+              "qty": 1,
+              "net": 1,
+              "tax": 1,
+              "cost": 0,
+              "stockCost": 1
+            }
+          ],
+          "net": 1,
+          "tax": 1,
+          "total": 2,
+          "refund": 2,
+          "accountId": "cash",
+          "warehouseId": "main",
+          "note": "مرتجع شراء مسجل سابقًا"
+        }
+      ],
+      "openings": [],
+      "settlements": [],
+      "orders": [],
+      "cheques": [],
+      "reconciliations": [],
+      "warehouses": [
+        {
+          "id": "main",
+          "name": "المخزن الرئيسي",
+          "active": true
+        }
+      ],
+      "bins": [
+        {
+          "warehouseId": "main",
+          "productId": "legacy-math-3",
+          "stock": 3
+        },
+        {
+          "warehouseId": "main",
+          "productId": "legacy-math-5",
+          "stock": 3
+        },
+        {
+          "warehouseId": "main",
+          "productId": "legacy-math-7",
+          "stock": 3
+        }
+      ],
+      "transfers": [],
+      "invoiceWarehouses": {
+        "legacy-math-9": "main"
+      },
+      "terms": {},
+      "closedThrough": "",
+      "taxRateBp": 0,
+      "issuer": {
+        "taxId": "",
+        "activityCode": "",
+        "branchCode": "",
+        "address": ""
+      },
+      "migratedAt": "2026-11-18T19:26:04.584Z",
+      "migrationReviewed": false,
+      "invoiceAmendments": [],
+      "nextInvoiceAmendment": 1,
+      "accountAdministration": {
+        "version": 1,
+        "changes": [],
+        "adjustments": []
+      }
+    },
+    "invoiceAmendmentVersion": 1,
+    "accountAdministrationVersion": 1,
+    "shipping": {
+      "version": 1,
+      "nextShipment": 1,
+      "carriers": [],
+      "shipments": [],
+      "fees": [],
+      "settlements": [],
+      "transfers": [],
+      "paymentRefs": [],
+      "paymentSettings": {
+        "instapayAccountId": "bank",
+        "vodafoneAccountId": "vodafoneCash",
+        "instapayAddress": "",
+        "vodafonePhone": ""
+      }
+    },
+    "shippingVersion": 1,
+    "enterprise": {
+      "version": 1,
+      "costCenters": [],
+      "assets": [],
+      "employees": [],
+      "loans": [],
+      "payrolls": [],
+      "withholdings": [],
+      "taxRemittances": [],
+      "approvalRules": [],
+      "approvalRequests": [],
+      "deliveries": [],
+      "payrollSettings": {
+        "employeeInsuranceBp": 0,
+        "employerInsuranceBp": 0,
+        "taxRateBp": 0,
+        "taxExemption": 0,
+        "insuranceCeiling": 0
+      },
+      "govSettings": {
+        "country": "EG",
+        "environment": "preprod",
+        "mode": "invoice",
+        "enabled": false
+      }
+    },
+    "enterpriseVersion": 1,
+    "customerOrdersVersion": 1,
+    "customerOrders": {
+      "nextOrder": 1,
+      "orders": []
+    },
+    "erpVersion": 1,
+    "erp": {
+      "version": 1,
+      "plans": [],
+      "requestLinks": [],
+      "procurements": []
+    },
+    "crmVersion": 1,
+    "crm": {
+      "nextTask": 1,
+      "tasks": [],
+      "contacts": []
+    }
+  }
+}

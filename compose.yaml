@@ -1,0 +1,17 @@
+services:
+  ftc:
+    build: .
+    restart: unless-stopped
+    init: true
+    ports:
+      - "127.0.0.1:3000:3000"
+    environment:
+      NODE_ENV: production
+      PUBLIC_ORIGIN: ${PUBLIC_ORIGIN:?Set the HTTPS address of FTC}
+      FTC_SETUP_KEY: ${FTC_SETUP_KEY:?Set the private setup key}
+      FTC_DATA_DIR: /data
+      TRUST_PROXY: "true"
+    volumes:
+      - ftc-data:/data
+volumes:
+  ftc-data:

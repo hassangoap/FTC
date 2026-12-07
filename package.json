@@ -1,0 +1,15 @@
+{
+  "name": "ftc-online",
+  "version": "5.25.0",
+  "private": true,
+  "description": "FTC ERP online: Arabic shared accounting, inventory, sales and service workspace",
+  "engines": { "node": ">=24.14.0 <25" },
+  "scripts": {
+    "start": "node server/index.cjs",
+    "test": "node --test --test-concurrency=1 tests/*.test.cjs",
+    "test:online": "node --test tests/online.test.cjs",
+    "test:browser": "node --test tests/online.browser.cjs",
+    "check": "node scripts/check.cjs",
+    "setup-key": "node -e \"console.log(require('node:crypto').randomBytes(32).toString('base64url'))\""
+  }
+}

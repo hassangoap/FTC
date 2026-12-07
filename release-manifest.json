@@ -1,0 +1,17 @@
+{
+  "name": "FTC Online",
+  "version": "5.25.0-online",
+  "basedOn": "FTC Windows 5.24.0",
+  "date": "2026-12-07",
+  "node": "24",
+  "sharedStorage": "server SQLite on persistent disk",
+  "initialCompany": "empty",
+  "unitAndHttpTests": 247,
+  "browserScenarios": 10,
+  "mobileViewports": [
+    "390x844",
+    "360x780"
+  ],
+  "publicationStatus": "prepared; GitHub account and hosting required",
+  "privateDataIncluded": false
+}
